@@ -1,0 +1,27 @@
+# web/docker-compose.yml (repo heydru-oficial/videos)
+#
+# videos.heydru.com: static page listing Eduardo's generated videos
+# (e.g. the Frutinovela). Content lives in /opt/launchpad/caddy/sites/videos
+# and is managed with ./publicar.py, which copies an .mp4 there and
+# regenerates index.html. Caddy reverse-proxies to this container by name
+# over launchpad_edge; no host ports are published. A separate container
+# (instead of a new Caddy bind mount) avoids recreating the shared proxy.
+#
+# The directory itself is mounted (not individual files) so new videos and
+# a regenerated index.html appear without restarting this container.
+
+name: videos
+
+services:
+  web:
+    image: nginxinc/nginx-unprivileged:1.29-alpine
+    container_name: launchpad-videos
+    restart: unless-stopped
+    volumes:
+      - /opt/launchpad/caddy/sites/videos:/usr/share/nginx/html:ro
+    networks:
+      - launchpad_edge
+
+networks:
+  launchpad_edge:
+    external: true
