@@ -9,16 +9,20 @@ publicados en **https://videos.heydru.com**.
 |---|---|
 | `frutinovela/` | La Frutinovela: telenovela de frutas con cuerpo de palitos, en blanco y negro, escenas fijas sin animación, 640×360. |
 | `web/` | La página videos.heydru.com: contenedor nginx y el script `publicar.py`. |
-| `instalar-dependencias.sh` | Instala los paquetes del sistema que hacen falta. |
+| `instalar-dependencias.sh` | Instala ffmpeg si falta. |
 
 ## Dependencias del sistema
 
-Instaladas con apt en el servidor el 2026-12-25:
+Instalada con apt en el servidor el 2026-12-25:
 
 | Paquete | Versión | Para qué |
 |---|---|---|
 | `ffmpeg` | 7:6.1.1-3ubuntu5 | Pasa los dibujos SVG a PNG (con librsvg) y une las escenas en el MP4. |
-| `sox` | 14.4.2 | Lo pide el modo de voz de Claude Code (`/voice`). En este servidor no sirve porque no tiene micrófono, pero quedó instalado. |
+
+`sox` también se instaló ese día para el modo de voz de Claude Code (`/voice`), pero
+se desinstaló el mismo día (con `libsox3`, `libsox-fmt-alsa`, `libsox-fmt-base` y las
+librerías que quedaron sin uso: `libltdl7`, `libopencore-amrnb0`, `libopencore-amrwb0`,
+`libwavpack1`) porque el servidor no tiene micrófono.
 
 No hace falta nada de Python fuera de la librería estándar. El servidor no tiene
 `pip` ni `python3-venv`, así que no se usa Pillow: los cuadros se dibujan como SVG
