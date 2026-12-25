@@ -1,0 +1,30 @@
+{
+  "titulo": "La Piña en Nochebuena",
+  "descripcion": "La fruta más elegante de la mesa... y la que nadie sabe pelar. Voz: daniela (Piper, dataset OpenSLR 61, CC BY-SA 4.0). Música: Noche de paz (dominio público).",
+  "salida": "pina_nochebuena.mp4",
+  "voz": {"modelo": "es_AR-daniela-high", "tono": 1.0, "lentitud": 1.0},
+  "musica": {"melodia": "noche_de_paz", "volumen": 0.16},
+  "pausa_antes": 1.0,
+  "pausa_despues": 1.6,
+  "escenas": [
+    {
+      "props": [{"tipo": "ventana_noche"}],
+      "personajes": [{"fruta": "pina", "x": 270, "cara": "feliz", "brazos": "jarras", "accesorios": []}],
+      "texto": "Todos los años igual: en Nochebuena soy la fruta más elegante de la mesa.",
+      "ancho_globo": 316, "habla": 306
+    },
+    {
+      "props": [{"tipo": "ventana_noche"}, {"tipo": "cuchillo", "x": 470, "mira": -1}],
+      "personajes": [{"fruta": "pina", "x": 270, "cara": "reojo", "brazos": "abajo", "mira": 1, "accesorios": []}],
+      "texto": "Y todos los años igual... nadie sabe cómo pelarme.",
+      "ancho_globo": 316, "habla": 306
+    },
+    {
+      "props": [{"tipo": "ventana_noche"}, {"tipo": "frutero", "x": 270}],
+      "personajes": [{"fruta": "pina", "x": 270, "cara": "feliz", "brazos": "abajo", "accesorios": []}],
+      "texto": "Así que aquí sigo, enterita. Feliz Navidad... nos vemos en Año Nuevo.",
+      "ancho_globo": 316, "habla": 306,
+      "pausa_despues": 2.2
+    }
+  ]
+}
