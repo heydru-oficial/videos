@@ -1,0 +1,32 @@
+{
+  "titulo": "La Fresa en Nochebuena",
+  "descripcion": "Una fresa cree que la invitaron a una cena romántica... Voz: daniela (Piper, dataset OpenSLR 61, CC BY-SA 4.0). Música: Noche de paz (dominio público).",
+  "salida": "fresa_nochebuena.mp4",
+  "voz": {"modelo": "es_AR-daniela-high", "tono": 1.05, "lentitud": 1.0},
+  "musica": {"melodia": "noche_de_paz", "volumen": 0.16},
+  "pausa_antes": 1.0,
+  "pausa_despues": 1.6,
+  "escenas": [
+    {
+      "props": [{"tipo": "ventana_noche"}],
+      "personajes": [{"fruta": "fresa", "x": 280, "cara": "feliz", "brazos": "jarras"}],
+      "texto": "Esta noche me invitaron a la mesa más importante del año."
+    },
+    {
+      "props": [{"tipo": "ventana_noche"}],
+      "personajes": [{"fruta": "fresa", "x": 280, "cara": "picara", "brazos": "corazon"}],
+      "texto": "Seguro es una cena romántica... velitas, música, champán."
+    },
+    {
+      "props": [{"tipo": "ventana_noche"}, {"tipo": "cuchillo", "x": 470, "mira": -1}],
+      "personajes": [{"fruta": "fresa", "x": 250, "cara": "susto", "brazos": "arriba", "mira": 1}],
+      "texto": "Un momento... ¿por qué la tía está picando a todos mis amigos?"
+    },
+    {
+      "props": [{"tipo": "ventana_noche"}, {"tipo": "frutero", "x": 280}],
+      "personajes": [{"fruta": "fresa", "x": 280, "cara": "triste", "brazos": "abajo"}],
+      "texto": "Era la ensalada de frutas. Feliz Nochebuena... nos vemos en el táper.",
+      "pausa_despues": 2.4
+    }
+  ]
+}
