@@ -1,0 +1,88 @@
+{
+  "titulo": "Frutas neurodivergentes · El Plátano en Nochebuena",
+  "descripcion": "Primer episodio de la serie: el Plátano tiene TDAH, autismo nivel 1 y trastorno específico del lenguaje, y vive la Nochebuena a su manera. Voz: davefx (Piper, CC0). Música: Noche de paz (dominio público).",
+  "salida": "platano_nochebuena.mp4",
+  "voz": {
+    "modelo": "es_ES-davefx-medium",
+    "tono": 1.0,
+    "lentitud": 1.08
+  },
+  "musica": {
+    "melodia": "noche_de_paz",
+    "volumen": 0.15
+  },
+  "pausa_antes": 1.0,
+  "pausa_despues": 1.6,
+  "escenas": [
+    {
+      "props": [
+        {
+          "tipo": "ventana_noche"
+        }
+      ],
+      "personajes": [
+        {
+          "fruta": "platano",
+          "x": 280,
+          "cara": "feliz",
+          "brazos": "abajo"
+        }
+      ],
+      "texto": "Nochebuena. Tengo que decirle algo bonito a la familia... ¿cómo se dice? Ya me sale.",
+      "ancho_globo": 360
+    },
+    {
+      "props": [
+        {
+          "tipo": "ventana_noche"
+        }
+      ],
+      "personajes": [
+        {
+          "fruta": "platano",
+          "x": 280,
+          "cara": "reojo",
+          "brazos": "abajo",
+          "mira": 1
+        }
+      ],
+      "texto": "Iba a ensayar, pero vi una luz que parpadeaba... y conté todas. Son ciento doce.",
+      "ancho_globo": 360
+    },
+    {
+      "props": [
+        {
+          "tipo": "ventana_noche"
+        }
+      ],
+      "personajes": [
+        {
+          "fruta": "platano",
+          "x": 110,
+          "cara": "dormido",
+          "brazos": "corazon"
+        }
+      ],
+      "texto": "Mucho ruido, muchos abrazos. Me quedo en mi rincón, con mi cáscara bien cerradita.",
+      "ancho_globo": 360
+    },
+    {
+      "props": [
+        {
+          "tipo": "ventana_noche"
+        }
+      ],
+      "personajes": [
+        {
+          "fruta": "platano",
+          "x": 280,
+          "cara": "feliz",
+          "brazos": "corazon"
+        }
+      ],
+      "texto": "Las palabras no me salen rápido... pero me salen del corazón. Feliz Navidad, a mi manera.",
+      "pausa_despues": 2.4,
+      "ancho_globo": 360
+    }
+  ]
+}
