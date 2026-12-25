@@ -1,0 +1,31 @@
+{
+  "titulo": "Título que sale en videos.heydru.com",
+  "descripcion": "Una línea de descripción.",
+  "salida": "nombre_del_video.mp4",
+  "voz": {"modelo": "es_MX-claude-high", "tono": 1.06, "lentitud": 1.05},
+  "musica": {"melodia": "noche_de_paz", "volumen": 0.16},
+  "pausa_antes": 1.2,
+  "pausa_despues": 1.8,
+  "escenas": [
+    {
+      "props": [{"tipo": "ventana_noche"}, {"tipo": "frutero", "x": 260}],
+      "personajes": [{"fruta": "manzana", "x": 260, "cara": "feliz", "brazos": "abajo"}],
+      "texto": "Lo que dice la fruta en esta escena."
+    },
+    {
+      "personajes": [
+        {"fruta": "platano", "x": 220, "cara": "nervios", "nombre": "Plátano"},
+        {"fruta": "fresa", "x": 420, "cara": "enojo", "brazos": "senala", "mira": -1, "nombre": "Fresa"}
+      ],
+      "texto": "Si hay dos frutas, el globo apunta a la que dice \"habla\".",
+      "habla": 420,
+      "voz": {"tono": 1.15}
+    },
+    {
+      "props": [{"tipo": "pina_grande", "x": 250, "cara": "dormido", "gorro": true}],
+      "personajes": [{"fruta": "manzana", "x": 316, "cara": "calladita", "mira": -1}],
+      "narrador": "Una escena sin voz, solo con narrador escrito arriba.",
+      "segundos": 3
+    }
+  ]
+}

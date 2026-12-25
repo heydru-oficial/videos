@@ -1,0 +1,27 @@
+{
+  "titulo": "La Manzana en Nochebuena",
+  "descripcion": "Monólogo de una manzana nerviosa en Nochebuena. Con voz y Noche de paz de fondo.",
+  "salida": "manzana_nochebuena.mp4",
+  "voz": {"modelo": "es_MX-claude-high", "tono": 1.06, "lentitud": 1.05},
+  "musica": {"melodia": "noche_de_paz", "volumen": 0.16},
+  "pausa_antes": 1.2,
+  "pausa_despues": 1.8,
+  "escenas": [
+    {
+      "props": [{"tipo": "ventana_noche"}, {"tipo": "frutero", "x": 260}],
+      "personajes": [{"fruta": "manzana", "x": 260, "cara": "feliz", "brazos": "abajo"}],
+      "texto": "Dicen que una manzana al día aleja al doctor."
+    },
+    {
+      "props": [{"tipo": "ventana_noche"}, {"tipo": "frutero", "x": 260}, {"tipo": "cuchillo", "x": 450, "mira": -1}],
+      "personajes": [{"fruta": "manzana", "x": 260, "cara": "reojo", "brazos": "abajo", "mira": 1}],
+      "texto": "Pero nadie pregunta quién me aleja a mí del cuchillo."
+    },
+    {
+      "props": [{"tipo": "ventana_noche"}, {"tipo": "pina_grande", "x": 250, "cara": "dormido", "gorro": true}],
+      "personajes": [{"fruta": "manzana", "x": 316, "cara": "calladita", "brazos": "abajo", "mira": -1}],
+      "texto": "Feliz Navidad... yo me quedo aquí calladita.",
+      "pausa_despues": 2.5
+    }
+  ]
+}
